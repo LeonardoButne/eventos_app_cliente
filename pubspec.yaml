@@ -1,0 +1,50 @@
+name: eventos_app_cliente
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Dependencies
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  cloud_firestore: ^4.13.5
+  firebase_storage: ^11.5.6
+  firebase_messaging: ^14.7.14
+
+  # Utility Packages
+  intl: ^0.18.1
+  cached_network_image: ^3.3.1
+  url_launcher: ^6.2.2
+
+  # Video Player Packages
+  video_player: ^2.8.2
+  chewie: ^1.7.5
+
+  # QR Code & Social Auth
+  qr_flutter: ^4.1.0
+  google_sign_in: ^6.1.0
+#  flutter_facebook_auth: ^4.3.1
+
+  # Icons
+  cupertino_icons: ^1.0.8
+  font_awesome_flutter: ^10.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  # Assets
+  assets:
+    - assets/images/google_icon.png
+    - assets/images/facebook_icon.png
+
+  uses-material-design: true
